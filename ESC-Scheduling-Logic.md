@@ -4,8 +4,6 @@
 
 To fulfill ESC permitting requirements, ESC Supervisors must conduct the following types of inspections on construction sites.
 
-![Types of ESC Inspections](https://surreybc.sharepoint.com/:i:/r/sites/PRJ0010780-ESCOnline/Business%20Analysis/ESC%20Diagrams/Types%20of%20ESC%20Inspections.JPG?csf=1&web=1&e=8liywa)
-
 
 NOTE:  Deficiency and Missed Inspection Follow-ups are both considered ‘Regular’ inspections.  
  
