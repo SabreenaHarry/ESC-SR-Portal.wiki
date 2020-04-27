@@ -16,3 +16,4 @@ The goals of the ESC SR Portal - Phase 2 project are to:
 
 # Wiki Contents
 
+[ESC SR Portal Glossary of Terms](https://github.com/SabreenaHarry/ESC-SR-Portal/wiki/ESC-SR-Portal---Glossary-of-Terms)
